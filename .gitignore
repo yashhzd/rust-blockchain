@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+Cargo.lock
+*.pdb
+.env
+*.json
+!Cargo.toml
